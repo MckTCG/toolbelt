@@ -1,3 +1,4 @@
+import {safeURL} from './deck-core.mjs';
 import {combineCatalog,matchCard,findPrinting,imageCandidates,rowsFromDeck,loadDeckDocument,chooseRows,LIB_KEY,DRAFT_KEY,DB_KEY,SUBTYPES} from './proxy-import-core.mjs';
 import {indexedArt,localArtworkFor} from './card-art-resolver.mjs';
 import {loadCentralTemp,mergeTempStores} from './temp-central-core.mjs';

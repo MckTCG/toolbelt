@@ -66,6 +66,16 @@ try {
  assert((await page.locator('#proxyImportStatus').textContent()).includes('centrally published TEMP'));
  await page.locator('#piSet').selectOption('TMPFLO');
  assert((await page.locator('#piResultCount').textContent()).includes('115 matching gameplay cards'));
+ // Metadata-only printing: link the source, but do not let a missing or invented
+ // image enter a print job. This also catches rendering errors on that branch.
+ await page.locator('#piSearch').fill('001');
+ const noArt=page.locator('.pi-card').first();
+ await noArt.getByText('Artwork not supplied').waitFor();
+ assert(await noArt.getByRole('link',{name:'Source'}).isVisible());
+ await noArt.locator('[data-quick-qty="1"]').click();
+ await page.waitForFunction(()=>document.querySelector('#proxyImportStatus')?.textContent.includes('No printable artwork loaded'));
+ assert.equal(await page.evaluate(()=>window.__proxyQueue.groups().length),0);
+
  for(const item of [
   {name:'Mega Lucario Z ex',number:'111',qty:4},
   {name:'Mega Garchomp Z ex',number:'112',qty:1},
