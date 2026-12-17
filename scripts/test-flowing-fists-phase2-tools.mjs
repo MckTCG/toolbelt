@@ -29,6 +29,10 @@ try{
  await explorer.waitForFunction(()=>[...document.querySelectorAll('#setFilter option')].some(x=>x.value==='TMPFLO'),{timeout:35000});
  await explorer.locator('#setFilter').selectOption('TMPFLO');
  assert((await explorer.locator('#resultCount').textContent()).includes('115'),'Card Explorer missing projected TEMP printings');
+ // The full set now exceeds one page; use search rather than assuming the
+ // Regigigas tile lies on the first page.
+ await explorer.locator('#search').fill('Regigigas');
+ await explorer.waitForFunction(()=>document.querySelector('#cardResults')?.textContent.includes('Regigigas'));
  assert((await explorer.locator('#cardResults').textContent()).includes('Regigigas'));
  await explorer.close();
 
