@@ -1,3 +1,4 @@
+import {previewEntity} from './preview-printing-core.mjs';
 import {safeURL,deckChecks,makePayload,payloadURL,sanitizePayload} from './deck-core.mjs';
 import {parseViewerDeck} from './deck-viewer-import.mjs';
 import {isBasic,missingStage,expandRows,sampleSeven,deckMetrics,anyHit,pairedHit,runOpeningExperiment,cardIdentity,cardLabel} from './opening-hand-core.mjs';
@@ -25,12 +26,7 @@ function setStatus(text, isError = false) {
 }
 function readStored(key) {try {return JSON.parse(localStorage.getItem(key) || 'null')} catch {return null}}
 function writeStored() {try {if (deck) localStorage.setItem(VIEW_KEY, JSON.stringify(deck)); else localStorage.removeItem(VIEW_KEY)} catch {}}
-function makeTempEntity(r) {
-  const pid = r.id + ':printing';
-  return {entity_id:r.id,name:r.name,card_type:r.category,stage:r.stage || '',subtypes:[],pokemon_types:r.pokemonType || '',hp:r.hp || '',
-    combined_text:r.textEN || '',temp:true,printings:[{printing_id:pid,set_code:r.setCode,card_number:r.number || '?',
-    image_url:localArtworkFor(artIndex,pid) || r.image || '',image_fallbacks:[]}]};
-}
+function makeTempEntity(r){return previewEntity(r,localArtworkFor(artIndex,r.id+':printing'))}
 async function loadCatalog() {
   $('catalogStatus').textContent = 'Loading Standard catalogue and TEMP cards…';
   try {

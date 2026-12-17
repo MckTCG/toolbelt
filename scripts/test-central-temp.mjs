@@ -15,9 +15,9 @@ const master=JSON.parse(db.match(/<script id="catalog" type="application\/json">
 const baseline=parseCentralTemp(JSON.parse(await fs.readFile('public/data/temp-catalog-v1.json','utf8')));
 assert.equal(baseline.schema,CENTRAL_TEMP_SCHEMA);
 const flowingFists=baseline.cards.filter(c=>c.setCode==='TMPFLO');
-assert.equal(flowingFists.length,18,'Expected four original plus fourteen Phase 2 photo proxies');
+assert.equal(flowingFists.length,115,'Projected Flowing Fists checklist must be complete');
 assert(flowingFists.every(c=>c.status==='provisional'&&c.reviewState==='accepted-temp'));
-assert(flowingFists.every(c=>c.image.startsWith('https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/')));
+assert.equal(baseline.cards.filter(c=>c.image.startsWith('https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/')).length,18);
 const baselineCount=baseline.cards.length;
 const candidate={source_url:'https://www.pokebeach.com/2026/11/japanese-only-test',
   discovery_id:'f'.repeat(22),set_name:'Unreleased JP Set',card_number:'21',
@@ -54,7 +54,7 @@ const second={...candidate,discovery_id:'a'.repeat(22),name:'Test Rival',card_nu
 const localOther=planTempAcceptance(second,first.store,{now:'2026-11-10T16:00:00Z'});
 const view=mergeTempStores(localOther.store,centralized);
 assert.equal(view.view.tempCards.length,baselineCount+2,'Local draft should remain playable alongside central card');
-assert.deepEqual(view.view.tempCards.filter(x=>x.setCode!=='TMPFLO').map(x=>x.name).sort(),['Test Rival','ワンパチ'].sort());
+assert.deepEqual(view.view.tempCards.filter(x=>!baseline.cards.some(c=>c.id===x.id)).map(x=>x.name).sort(),['Test Rival','ワンパチ'].sort());
 assert.equal(combineCatalog(master,view.view).cards.filter(x=>x.temp).length,baselineCount+2);
 
 const collision={...proposal,cards:[{...proposal.cards[0],id:'temp:reveal:separate-identity'}]};

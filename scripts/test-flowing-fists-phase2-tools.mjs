@@ -28,7 +28,11 @@ try{
  await explorer.goto(url+'/card-db.html',{waitUntil:'domcontentloaded',timeout:45000});
  await explorer.waitForFunction(()=>[...document.querySelectorAll('#setFilter option')].some(x=>x.value==='TMPFLO'),{timeout:35000});
  await explorer.locator('#setFilter').selectOption('TMPFLO');
- assert((await explorer.locator('#resultCount').textContent()).includes('18'),'Card Explorer missing 18 TEMP printings');
+ assert((await explorer.locator('#resultCount').textContent()).includes('115'),'Card Explorer missing projected TEMP printings');
+ // The full set now exceeds one page; use search rather than assuming the
+ // Regigigas tile lies on the first page.
+ await explorer.locator('#search').fill('Regigigas');
+ await explorer.waitForFunction(()=>document.querySelector('#cardResults')?.textContent.includes('Regigigas'));
  assert((await explorer.locator('#cardResults').textContent()).includes('Regigigas'));
  await explorer.close();
 
@@ -36,10 +40,10 @@ try{
  await builder.goto(url+'/deck-builder.html',{waitUntil:'domcontentloaded',timeout:45000});
  await builder.waitForFunction(()=>[...document.querySelectorAll('#setFilter option')].some(x=>x.value==='TMPFLO'),{timeout:35000});
  await builder.locator('#setFilter').selectOption('TMPFLO');
- assert((await builder.locator('#resultCount').textContent()).includes('18'),'Deck Builder missing 18 TEMP printings');
+ assert((await builder.locator('#resultCount').textContent()).includes('115'),'Deck Builder missing projected TEMP printings');
 
  // Same-name Mega Lucario printings must survive separately in the deck.
- for(const num of ['097','111','113']){
+ for(const num of ['097','111','115']){
   await builder.locator('#search').fill(num);
   await builder.waitForFunction(()=>document.querySelectorAll('#cardResults [data-add]').length===1,{timeout:10000});
   await builder.locator('#cardResults [data-add]').first().click();
@@ -56,9 +60,9 @@ try{
  assert.equal(exported.cards.length,3);
  assert(exported.cards.every(c=>c.temp===true&&c.image?.includes('/assets/flowing-fists-leaks/cards/')));
  assert(exported.cards.every(c=>c.textEN===''), 'No unverified game mechanics should be invented');
- assert.deepEqual(exported.cards.map(c=>String(Number(c.number))).sort(),['97','111','113'].sort());
+ assert.deepEqual(exported.cards.map(c=>String(Number(c.number))).sort(),['97','111','115'].sort());
  assert.deepEqual(errors,[]);
- console.log('PASS Flowing Fists Explorer+Deck Builder: 18 TEMP printings, two same-name Lucario artworks, valid manual simulator payload with exact provisional images.');
+ console.log('PASS Flowing Fists Explorer+Deck Builder: 115 projected TEMP printings, three same-name Lucario artworks, valid manual simulator payload with exact provisional images.');
 }finally{
  await browser.close();await new Promise(resolve=>server.close(resolve))
 }

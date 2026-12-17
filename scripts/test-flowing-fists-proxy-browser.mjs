@@ -12,8 +12,8 @@ const root=path.resolve(fileURLToPath(new URL('../public/',import.meta.url)));
 const photos=path.join(root,'assets/flowing-fists-leaks');
 const manifest=JSON.parse(fs.readFileSync(path.join(photos,'manifest-v1.json'),'utf8'));
 const catalog=parseCentralTemp(JSON.parse(fs.readFileSync(path.join(root,'data/temp-catalog-v1.json'),'utf8')));
-const cards=catalog.cards.filter(c=>c.setCode==='TMPFLO');
-assert.equal(cards.length,18,'Four original plus fourteen Phase 2 provisional printings expected');
+const cards=catalog.cards.filter(c=>c.image.includes('/assets/flowing-fists-leaks/cards/'));
+assert.equal(cards.length,18,'Existing images remain intact, including unresolved leaks');
 assert.equal(manifest.cards.length,18,'Eighteen individually cropped sources expected');
 assert.equal(new Set(manifest.cards.map(x=>x.sha256)).size,18);
 for(const x of manifest.cards){
@@ -65,7 +65,17 @@ try {
  await page.waitForFunction(()=>document.querySelector('#proxyImportStatus')?.textContent.includes('ready'),{timeout:35000});
  assert((await page.locator('#proxyImportStatus').textContent()).includes('centrally published TEMP'));
  await page.locator('#piSet').selectOption('TMPFLO');
- assert((await page.locator('#piResultCount').textContent()).includes('18 matching gameplay cards'));
+ assert((await page.locator('#piResultCount').textContent()).includes('115 matching gameplay cards'));
+ // Metadata-only printing: link the source, but do not let a missing or invented
+ // image enter a print job. This also catches rendering errors on that branch.
+ await page.locator('#piSearch').fill('001');
+ const noArt=page.locator('.pi-card').first();
+ await noArt.getByText('Artwork not supplied').waitFor();
+ assert(await noArt.getByRole('link',{name:'Source'}).isVisible());
+ await noArt.locator('[data-quick-qty="1"]').click();
+ await page.waitForFunction(()=>document.querySelector('#proxyImportStatus')?.textContent.includes('No printable artwork loaded'));
+ assert.equal(await page.evaluate(()=>window.__proxyQueue.groups().length),0);
+
  for(const item of [
   {name:'Mega Lucario Z ex',number:'111',qty:4},
   {name:'Mega Garchomp Z ex',number:'112',qty:1},
@@ -74,8 +84,8 @@ try {
   {name:'Hawlucha',number:'087',qty:2},
   {name:'Regigigas',number:'091',qty:1},
   {name:'Mega Lucario Z ex',number:'097',qty:1},
-  {name:'Mega Absol Z ex',number:'110',qty:1},
-  {name:"Korrina's Seriousness",number:'113',qty:1},
+  {name:'Mega Absol Z ex',number:'094',qty:1},
+  {name:"Korrina's Seriousness",number:'103',qty:1},
   {name:'Mega Glimmora ex',number:'055',qty:1}
  ]){
   await page.locator('#piSearch').fill(item.number);

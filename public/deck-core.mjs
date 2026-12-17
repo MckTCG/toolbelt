@@ -1,3 +1,4 @@
+import {matchesPrinting} from './preview-printing-core.mjs';
 export const normalizeName=s=>String(s||'').normalize('NFKC').replace(/[’‘]/g,"'").trim().toLowerCase();
 export const safeURL=v=>{try{const u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
 export const baseStage=c=>String(c.stage||'').split(',')[0].trim();
@@ -29,7 +30,7 @@ export function parseTextDeck(text,cards){
   line=line.replace(/^\*\s*/, '');const m=line.match(/^(\d+)\s+(.+?)(?:\s+([A-Za-z0-9-]{2,40})\s+(\d{1,4}[a-z]?))?$/);
   if(!m){errors.push('Could not read: '+line);continue}const qty=Number(m[1]),name=m[2],set=m[3],num=m[4];
   if(qty<1||qty>100){errors.push('Invalid quantity: '+name);continue}
-  const candidates=cards.filter(c=>normalizeName(c.name)===normalizeName(name)).flatMap(c=>c.printings.filter(p=>(!set||p.set_code.toUpperCase()===set.toUpperCase())&&(!num||String(p.card_number).replace(/^0+(?=\d)/,'')===num.replace(/^0+(?=\d)/,''))).map(p=>({c,p})));
+  const candidates=cards.filter(c=>normalizeName(c.name)===normalizeName(name)).flatMap(c=>c.printings.filter(p=>(!set||matchesPrinting(p,set,num))).map(p=>({c,p})));
   const identities=new Set(candidates.map(x=>x.c.entity_id));
   if(!candidates.length){errors.push('Not found in Card DB: '+line);continue}if(identities.size>1){errors.push('Specify set and card number for '+name);continue}
   const {c,p}=candidates[0];rows.push({entityId:c.entity_id,printingId:p.printing_id,qty});

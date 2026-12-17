@@ -1,3 +1,4 @@
+import {previewEntity} from './preview-printing-core.mjs';
 import {normalizeName,safeURL,baseStage,isBasicEnergy,deckChecks,makePayload,payloadURL,parseTextDeck,mergeLines,sanitizePayload} from './deck-core.mjs';
 import {indexedArt,localArtworkFor} from './card-art-resolver.mjs';
 import {loadCentralTemp,mergeTempStores} from './temp-central-core.mjs';
@@ -21,7 +22,7 @@ function imageFallbacks(p){
 function imageHTML(src,alt,attrs='',fallbacks=[]){return `<img src="${esc(safeURL(src))}" alt="${esc(alt)}" data-fallbacks="${esc(JSON.stringify(fallbacks.map(safeURL).filter(Boolean)))}" ${attrs}>`}
 function advanceImage(img){let candidates=[];try{candidates=JSON.parse(img.dataset.fallbacks||'[]')}catch{}const next=candidates.shift();img.dataset.fallbacks=JSON.stringify(candidates);if(next)img.src=next}
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG')advanceImage(e.target)},true);
-function tempEntity(r){return {entity_id:r.id,name:r.name,card_type:r.category,stage:r.stage||'',pokemon_types:r.pokemonType||'',hp:r.hp||'',evolves_from:r.evolvesFrom||'',combined_text:r.textEN||'',temp:true,tempStatus:r.status,printings:[{printing_id:r.id+':printing',set_code:r.setCode,card_number:r.number||'?',image_url:localArtworkFor(localArt,r.id+':printing')||r.image||'',rarity:'Provisional'}]}}
+function tempEntity(r){return previewEntity(r,localArtworkFor(localArt,r.id+':printing'))}
 function tags(c){return (dbStore.tags?.[c.entity_id]||[]).filter(t=>t.status==='approved')}
 function integrateCatalog(){
  const browserStore=readJSON(DB_KEY,{});
@@ -84,7 +85,7 @@ function saveDeck(copy=false){
 }
 function replaceDraft(next){if(dirty&&deck.rows.length&&!confirm('Replace this draft? Export or save it first if you want to keep it.'))return false;deck=next;dirty=true;undo=[];redo=[];rememberDraft();renderDeck();return true}
 function showCard(c,pid){if(!c)return;preview={c,pid:pid||c.printings[0]?.printing_id};$('previewTitle').textContent=c.name;$('previewMeta').textContent=[c.temp?'TEMP · provisional':'Standard snapshot',c.card_type,c.pokemon_types,c.stage,c.hp?c.hp+' HP':''].filter(Boolean).join(' · ');$('previewPrint').innerHTML=(c.printings||[]).map(p=>`<option value="${esc(p.printing_id)}">${esc(p.set_code)} #${esc(p.card_number)} · ${esc(p.rarity||'Artwork')}</option>`).join('');$('previewPrint').value=preview.pid;renderPreview();$('cardDialog').showModal()}
-function renderPreview(){const p=preview.c.printings.find(p=>p.printing_id===$('previewPrint').value)||preview.c.printings[0];preview.pid=p?.printing_id;$('previewImage').dataset.fallbacks=JSON.stringify(p?.image_fallbacks||[]);$('previewImage').src=safeURL(p?.image_url);$('previewImage').alt=preview.c.name;$('previewText').textContent=preview.c.combined_text||(isBasicEnergy(preview.c)?'Basic Energy — no printed effect text.':'No English mechanics text entered yet.');$('previewAdd').disabled=!cardMap.has(preview.c.entity_id)}
+function renderPreview(){const p=preview.c.printings.find(p=>p.printing_id===$('previewPrint').value)||preview.c.printings[0];preview.pid=p?.printing_id;$('previewImage').dataset.fallbacks=JSON.stringify(p?.image_fallbacks||[]);$('previewImage').src=safeURL(p?.image_url);$('previewImage').alt=preview.c.name;$('previewSource').hidden=!safeURL(p?.source_url);$('previewSource').href=safeURL(p?.source_url)||'#';$('previewText').textContent=preview.c.combined_text||(isBasicEnergy(preview.c)?'Basic Energy — no printed effect text.':'No English mechanics text entered yet.');$('previewAdd').disabled=!cardMap.has(preview.c.entity_id)}
 function download(name,data,type='application/json'){const blob=new Blob([typeof data==='string'?data:JSON.stringify(data,null,2)],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
 const filename=()=>deck.name.replace(/[^a-z0-9_-]+/gi,'_').slice(0,70)||'Deck';
 function currentPayload(launch='quick'){return makePayload(deck,resolvedRows(),location.origin+location.pathname,launch)}

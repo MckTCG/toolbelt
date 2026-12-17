@@ -1,3 +1,4 @@
+import {previewEntity} from './preview-printing-core.mjs';
 import {normalizeName,isBasicEnergy,parseTextDeck,sanitizePayload,mergeLines,safeURL} from './deck-core.mjs';
 
 export const DB_KEY='tcg-lab-card-db-v0.1';
@@ -9,13 +10,11 @@ export const SUBTYPES={
  'Trainer':['Item','Supporter','Pokémon Tool','Stadium'],
  'Energy':['Basic','Special']
 };
-export function tempEntity(r){
- return {entity_id:r.id,name:r.name,card_type:r.category,stage:r.stage||'',pokemon_types:r.pokemonType||'',hp:r.hp||'',temp:true,printings:[{printing_id:r.id+':printing',set_code:r.setCode,card_number:r.number||'?',rarity:'TEMP',image_url:r.image||''}]};
-}
+export const tempEntity=previewEntity;
 export function combineCatalog(standard,dbStore={}){
  if(!Array.isArray(standard?.entities)||!Array.isArray(standard?.sets))throw Error('Invalid Card DB catalogue.');
  const tempSets=new Set((dbStore.tempSets||[]).filter(s=>s?.code&&s.code!=='TMPDELTAREIGN').map(s=>s.code));
- const temp=(dbStore.tempCards||[]).filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&tempSets.has(r.setCode)).map(tempEntity);
+ const temp=(dbStore.tempCards||[]).filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&tempSets.has(r.setCode)).map(r=>tempEntity(r));
  return {cards:[...standard.entities,...temp],sets:[...standard.sets.map(s=>({code:s.set_code,name:s.name})),...(dbStore.tempSets||[]).filter(s=>tempSets.has(s.code)).map(s=>({code:s.code,name:'TEMP — '+s.name}))]};
 }
 export function subtypeOf(c){

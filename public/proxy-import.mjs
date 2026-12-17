@@ -1,3 +1,4 @@
+import {safeURL} from './deck-core.mjs';
 import {combineCatalog,matchCard,findPrinting,imageCandidates,rowsFromDeck,loadDeckDocument,chooseRows,LIB_KEY,DRAFT_KEY,DB_KEY,SUBTYPES} from './proxy-import-core.mjs';
 import {indexedArt,localArtworkFor} from './card-art-resolver.mjs';
 import {loadCentralTemp,mergeTempStores} from './temp-central-core.mjs';
@@ -48,7 +49,7 @@ function renderCards(){
   const opts=choices(c,filters.set);if(!opts.length)return '';
   const selected=opts.find(p=>p.printing_id===chosen.get(c.entity_id))||opts[0];
   return '<article class="pi-card" data-card="'+esc(c.entity_id)+'">'+artHTML(selected,c.name)+
-   '<strong>'+esc(c.name)+'</strong><div class="pi-sub">'+esc(c.card_type)+(c.stage?' · '+esc(c.stage):'')+(c.temp?' · TEMP':'')+'</div>'+
+   '<strong>'+esc(c.name)+'</strong>'+(c.temp&&!previewImage(selected).length?'<div class="pi-sub">Artwork not supplied'+(safeURL(selected.source_url)?' · <a href="'+esc(safeURL(selected.source_url))+'" target="_blank" rel="noopener noreferrer">Source</a>':'')+'</div>':'')+'<div class="pi-sub">'+esc(c.card_type)+(c.stage?' · '+esc(c.stage):'')+(c.temp?' · TEMP':'')+'</div>'+
    '<select data-card-print="'+esc(c.entity_id)+'" aria-label="Select artwork for '+esc(c.name)+'">'+opts.map(p=>option(p).replace('value="'+esc(p.printing_id)+'"','value="'+esc(p.printing_id)+'"'+(p.printing_id===selected.printing_id?' selected':''))).join('')+'</select>'+
    '<div class="pi-add"><input type="number" data-card-qty="'+esc(c.entity_id)+'" min="1" max="999" value="1" aria-label="Copies of '+esc(c.name)+'"><button type="button" data-add-card="'+esc(c.entity_id)+'" class="primary">Add</button></div>'+
    '<div class="pi-quick"><span class="pi-sub">Quick add:</span>'+[1,2,3,4].map(n=>'<button type="button" data-quick-card="'+esc(c.entity_id)+'" data-quick-qty="'+n+'">'+n+'</button>').join('')+'</div></article>';

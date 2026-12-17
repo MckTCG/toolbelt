@@ -1,19 +1,2235 @@
 {
   "schema": "tcg-lab-central-temp-v1",
-  "updated_at": "2026-11-18T10:55:00Z",
+  "updated_at": "2026-12-17T00:00:00Z",
   "sets": [
     {
       "code": "TMPFLO",
       "name": "Flowing Fists",
       "createdAt": "2026-11-18T10:00:00Z",
       "provisional": true
+    },
+    {
+      "code": "TMPFLOLEAK",
+      "name": "Flowing Fists — unresolved historic leaks",
+      "createdAt": "2026-12-17T00:00:00Z",
+      "provisional": true
+    },
+    {
+      "code": "TMPAURASEEKER",
+      "name": "Aura Seeker — Japanese-only printings",
+      "createdAt": "2026-12-17T00:00:00Z",
+      "provisional": true
     }
   ],
   "cards": [
     {
-      "id": "temp:reveal:0000000000000000000001",
+      "id": "temp:flo:001",
       "setCode": "TMPFLO",
-      "number": "111",
+      "number": "001",
+      "name": "Bellsprout",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Grass",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/1",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "001",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "001",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:002",
+      "setCode": "TMPFLO",
+      "number": "002",
+      "name": "Weepinbell",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Grass",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/2",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "002",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "002",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:003",
+      "setCode": "TMPFLO",
+      "number": "003",
+      "name": "Victreebel",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Grass",
+      "hp": "150",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/3",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "003",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "003",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:004",
+      "setCode": "TMPFLO",
+      "number": "004",
+      "name": "Yanma",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Grass",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/4",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "004",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "004",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:005",
+      "setCode": "TMPFLO",
+      "number": "005",
+      "name": "Yanmega",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Grass",
+      "hp": "130",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/5",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "005",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "005",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:006",
+      "setCode": "TMPFLO",
+      "number": "006",
+      "name": "Treecko",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Grass",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/6",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "006",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "006",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:007",
+      "setCode": "TMPFLO",
+      "number": "007",
+      "name": "Grovyle",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Grass",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/7",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "007",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "007",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:008",
+      "setCode": "TMPFLO",
+      "number": "008",
+      "name": "Sceptile ex",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Grass",
+      "hp": "310",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/8",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "008",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "008",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:009",
+      "setCode": "TMPFLO",
+      "number": "009",
+      "name": "Karrablast",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Grass",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/9",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "009",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "009",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:010",
+      "setCode": "TMPFLO",
+      "number": "010",
+      "name": "Shelmet",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Grass",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/10",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "010",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "010",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:011",
+      "setCode": "TMPFLO",
+      "number": "011",
+      "name": "Accelgor",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Grass",
+      "hp": "100",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/11",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "011",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "011",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:012",
+      "setCode": "TMPFLO",
+      "number": "012",
+      "name": "Vulpix",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fire",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/12",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "012",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "012",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:013",
+      "setCode": "TMPFLO",
+      "number": "013",
+      "name": "Ninetales",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Fire",
+      "hp": "110",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/13",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "013",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "013",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:014",
+      "setCode": "TMPFLO",
+      "number": "014",
+      "name": "Squirtle",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Water",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/14",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "014",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "014",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:015",
+      "setCode": "TMPFLO",
+      "number": "015",
+      "name": "Wartortle",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Water",
+      "hp": "110",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/15",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "015",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "015",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:016",
+      "setCode": "TMPFLO",
+      "number": "016",
+      "name": "Blastoise",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Water",
+      "hp": "170",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/16",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "016",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "016",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:017",
+      "setCode": "TMPFLO",
+      "number": "017",
+      "name": "Wooper",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Water",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/17",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "017",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "017",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:018",
+      "setCode": "TMPFLO",
+      "number": "018",
+      "name": "Quagsire",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Water",
+      "hp": "130",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/18",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "018",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "018",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:019",
+      "setCode": "TMPFLO",
+      "number": "019",
+      "name": "Buizel",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Water",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/19",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "019",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "019",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:020",
+      "setCode": "TMPFLO",
+      "number": "020",
+      "name": "Floatzel ex",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Water",
+      "hp": "260",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/20",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "020",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "020",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:021",
+      "setCode": "TMPFLO",
+      "number": "021",
+      "name": "Cryogonal",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Water",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/21",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "021",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "021",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:da1a7bbe3b2f8c83e4e5f2",
+      "setCode": "TMPFLO",
+      "number": "022",
+      "name": "Mega Tatsugiri ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Water",
+      "hp": "260",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-tatsugiri-ex-022.jpg",
+      "source": "https://www.justinbasil.com/flowing-fists-set-list",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "da1a7bbe3b2f8c83e4e5f2",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://www.justinbasil.com/flowing-fists-set-list"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "da1a7bbe3b2f8c83e4e5f2"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "022",
+          "status": "projected"
+        }
+      ],
+      "rarity": "Preview"
+    },
+    {
+      "id": "temp:flo:023",
+      "setCode": "TMPFLO",
+      "number": "023",
+      "name": "Oricorio",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Lightning",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/22",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "023",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "022",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:024",
+      "setCode": "TMPFLO",
+      "number": "024",
+      "name": "Pawmi",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Lightning",
+      "hp": "50",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/23",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "024",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "023",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:025",
+      "setCode": "TMPFLO",
+      "number": "025",
+      "name": "Pawmo",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Lightning",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/24",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "025",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "024",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:026",
+      "setCode": "TMPFLO",
+      "number": "026",
+      "name": "Pawmot",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Lightning",
+      "hp": "130",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/25",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "026",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "025",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:027",
+      "setCode": "TMPFLO",
+      "number": "027",
+      "name": "Natu",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "50",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/26",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "027",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "026",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:028",
+      "setCode": "TMPFLO",
+      "number": "028",
+      "name": "Xatu",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Psychic",
+      "hp": "100",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/27",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "028",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "027",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:029",
+      "setCode": "TMPFLO",
+      "number": "029",
+      "name": "Meditite",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/28",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "029",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "028",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:030",
+      "setCode": "TMPFLO",
+      "number": "030",
+      "name": "Medicham",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Psychic",
+      "hp": "120",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/29",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "030",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "029",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:031",
+      "setCode": "TMPFLO",
+      "number": "031",
+      "name": "Mega Absol Z ex",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "270",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/30",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "031",
+          "status": "confirmed-preview"
+        },
+        {
+          "setCode": "M7",
+          "number": "030",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:cac875ba4edd2845bd2195",
+      "setCode": "TMPFLO",
+      "number": "032",
+      "name": "Sigilyph ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "210",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/sigilyph-ex-032.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/31",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "cac875ba4edd2845bd2195",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/31"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "cac875ba4edd2845bd2195"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "032",
+          "status": "confirmed-preview"
+        },
+        {
+          "setCode": "M7",
+          "number": "031",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare"
+    },
+    {
+      "id": "temp:flo:033",
+      "setCode": "TMPFLO",
+      "number": "033",
+      "name": "Meloetta",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/32",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "033",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "032",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:034",
+      "setCode": "TMPFLO",
+      "number": "034",
+      "name": "Oranguru",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "120",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/33",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "034",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "033",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:035",
+      "setCode": "TMPFLO",
+      "number": "035",
+      "name": "Hatenna",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/34",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "035",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "034",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:036",
+      "setCode": "TMPFLO",
+      "number": "036",
+      "name": "Hattrem",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Psychic",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/35",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "036",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "035",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:037",
+      "setCode": "TMPFLO",
+      "number": "037",
+      "name": "Hatterene",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Psychic",
+      "hp": "150",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/36",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "037",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "036",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:038",
+      "setCode": "TMPFLO",
+      "number": "038",
+      "name": "Machop",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/37",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "038",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "037",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:039",
+      "setCode": "TMPFLO",
+      "number": "039",
+      "name": "Machoke",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Fighting",
+      "hp": "110",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/38",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "039",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "038",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:040",
+      "setCode": "TMPFLO",
+      "number": "040",
+      "name": "Machamp",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Fighting",
+      "hp": "180",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/39",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "040",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "039",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:041",
+      "setCode": "TMPFLO",
+      "number": "041",
+      "name": "Hitmontop",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "100",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/40",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "041",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "040",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:042",
+      "setCode": "TMPFLO",
+      "number": "042",
+      "name": "Trapinch",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/41",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "042",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "041",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:043",
+      "setCode": "TMPFLO",
+      "number": "043",
+      "name": "Barboach",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/42",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "043",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "042",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:044",
+      "setCode": "TMPFLO",
+      "number": "044",
+      "name": "Whiscash",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Fighting",
+      "hp": "130",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/43",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "044",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "043",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:a76b8905505cb6c781b462",
+      "setCode": "TMPFLO",
+      "number": "045",
+      "name": "Riolu",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "80",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/riolu-045.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/44",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "a76b8905505cb6c781b462",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/44"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "a76b8905505cb6c781b462"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "045",
+          "status": "confirmed-preview"
+        },
+        {
+          "setCode": "M7",
+          "number": "044",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common"
+    },
+    {
+      "id": "temp:flo:046",
+      "setCode": "TMPFLO",
+      "number": "046",
+      "name": "Throh",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "130",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/45",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "046",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "045",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:047",
+      "setCode": "TMPFLO",
+      "number": "047",
+      "name": "Hawlucha",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/46",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "047",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "046",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:048",
+      "setCode": "TMPFLO",
+      "number": "048",
+      "name": "Falinks",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/47",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "048",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "047",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:049",
+      "setCode": "TMPFLO",
+      "number": "049",
+      "name": "Kubfu",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/48",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "049",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "048",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:050",
+      "setCode": "TMPFLO",
+      "number": "050",
+      "name": "Single Strike Urshifu",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Fighting",
+      "hp": "140",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/49",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "050",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "049",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:051",
+      "setCode": "TMPFLO",
+      "number": "051",
+      "name": "Rapid Strike Urshifu",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Fighting",
+      "hp": "140",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/50",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "051",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "050",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:052",
+      "setCode": "TMPFLO",
+      "number": "052",
+      "name": "Inkay",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Darkness",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/51",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "052",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "051",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:053",
+      "setCode": "TMPFLO",
+      "number": "053",
+      "name": "Malamar",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Darkness",
+      "hp": "110",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/52",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "053",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "052",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:054",
+      "setCode": "TMPFLO",
+      "number": "054",
+      "name": "Glimmet",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Darkness",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/53",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "054",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "053",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:f18da42be3591286bb4d77",
+      "setCode": "TMPFLO",
+      "number": "055",
+      "name": "Mega Glimmora ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Darkness",
+      "hp": "320",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-glimmora-ex-055.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/54",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "f18da42be3591286bb4d77",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/54"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "f18da42be3591286bb4d77"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "055",
+          "status": "confirmed-preview"
+        },
+        {
+          "setCode": "M7",
+          "number": "054",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare"
+    },
+    {
+      "id": "temp:flo:056",
+      "setCode": "TMPFLO",
+      "number": "056",
+      "name": "Ting Lu",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Darkness",
+      "hp": "140",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/55",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "056",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "055",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:057",
+      "setCode": "TMPFLO",
+      "number": "057",
+      "name": "Mawile",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Metal",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/56",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "057",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "056",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:ae89b7a6504fd39697ac43",
+      "setCode": "TMPFLO",
+      "number": "058",
       "name": "Mega Lucario Z ex",
       "nameJP": "",
       "category": "Pokémon",
@@ -21,8 +2237,8 @@
       "pokemonType": "Metal",
       "hp": "330",
       "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-111.jpg",
-      "source": "https://darkdex.app/blog/flowing-fists-leak-mega-lucario-z-garchomp-z-secret-rares",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-058.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/57",
       "textEN": "",
       "language": "en",
       "translationStatus": "unofficial",
@@ -30,93 +2246,918 @@
       "weakness": "",
       "resistance": "",
       "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
-      "discoveryId": "0000000000000000000001",
-      "addedAt": "2026-11-18T10:00:00Z",
-      "updatedAt": "2026-11-18T10:00:00Z",
+      "discoveryId": "ae89b7a6504fd39697ac43",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:00:00Z",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/57"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
-        "0000000000000000000001"
-      ]
+        "ae89b7a6504fd39697ac43"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "058",
+          "status": "confirmed-preview"
+        },
+        {
+          "setCode": "M7",
+          "number": "057",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare"
     },
     {
-      "id": "temp:reveal:0000000000000000000002",
+      "id": "temp:flo:059",
       "setCode": "TMPFLO",
-      "number": "112",
-      "name": "Mega Garchomp Z ex",
+      "number": "059",
+      "name": "Escavalier",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Metal",
+      "hp": "120",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/58",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "059",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "058",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:d121588861b0fe6dda5f57",
+      "setCode": "TMPFLO",
+      "number": "060",
+      "name": "Togedemaru ex",
       "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Metal",
+      "hp": "170",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/togedemaru-ex-060.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/59",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "d121588861b0fe6dda5f57",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/59"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "d121588861b0fe6dda5f57"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "060",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "059",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare"
+    },
+    {
+      "id": "temp:flo:061",
+      "setCode": "TMPFLO",
+      "number": "061",
+      "name": "Varoom",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Metal",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/60",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "061",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "060",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:062",
+      "setCode": "TMPFLO",
+      "number": "062",
+      "name": "Revavroom",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Metal",
+      "hp": "140",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/61",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "062",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "061",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:063",
+      "setCode": "TMPFLO",
+      "number": "063",
+      "name": "Orthworm",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Metal",
+      "hp": "150",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/62",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "063",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "062",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:064",
+      "setCode": "TMPFLO",
+      "number": "064",
+      "name": "Vibrava",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Dragon",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/63",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "064",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "063",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:065",
+      "setCode": "TMPFLO",
+      "number": "065",
+      "name": "Flygon",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Dragon",
+      "hp": "150",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/64",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "065",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "064",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:066",
+      "setCode": "TMPFLO",
+      "number": "066",
+      "name": "Gible",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Dragon",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/65",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "066",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "065",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:067",
+      "setCode": "TMPFLO",
+      "number": "067",
+      "name": "Gabite",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Dragon",
+      "hp": "100",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/66",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "067",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "066",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:068",
+      "setCode": "TMPFLO",
+      "number": "068",
+      "name": "Mega Garchomp Z ex",
       "category": "Pokémon",
       "stage": "Stage 2",
       "pokemonType": "Dragon",
       "hp": "360",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-garchomp-z-ex-112.jpg",
-      "source": "https://darkdex.app/blog/flowing-fists-leak-mega-lucario-z-garchomp-z-secret-rares",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/67",
+      "language": "jp",
+      "translationStatus": "jp-only",
       "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
-      "discoveryId": "0000000000000000000002",
-      "addedAt": "2026-11-18T10:00:00Z",
-      "updatedAt": "2026-11-18T10:00:00Z",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "068",
+          "status": "confirmed-preview"
+        },
+        {
+          "setCode": "M7",
+          "number": "067",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Double Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:00:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "0000000000000000000002"
-      ]
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
     },
     {
-      "id": "temp:reveal:0000000000000000000003",
+      "id": "temp:flo:069",
       "setCode": "TMPFLO",
-      "number": "083",
-      "name": "Blastoise",
-      "nameJP": "",
+      "number": "069",
+      "name": "Drampa",
       "category": "Pokémon",
-      "stage": "Stage 2",
-      "pokemonType": "Water",
-      "hp": "170",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/blastoise-083.jpg",
-      "source": "https://darkdex.app/blog/flowing-fists-leak-mega-lucario-z-garchomp-z-secret-rares",
+      "stage": "Basic",
+      "pokemonType": "Dragon",
+      "hp": "130",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/68",
+      "language": "jp",
+      "translationStatus": "jp-only",
       "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
-      "discoveryId": "0000000000000000000003",
-      "addedAt": "2026-11-18T10:00:00Z",
-      "updatedAt": "2026-11-18T10:00:00Z",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "069",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "068",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:00:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "0000000000000000000003"
-      ]
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:070",
+      "setCode": "TMPFLO",
+      "number": "070",
+      "name": "Meowth",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Colorless",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/69",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "070",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "069",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:071",
+      "setCode": "TMPFLO",
+      "number": "071",
+      "name": "Persian",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Colorless",
+      "hp": "100",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/70",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "071",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "070",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:072",
+      "setCode": "TMPFLO",
+      "number": "072",
+      "name": "Kecleon",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Colorless",
+      "hp": "80",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/71",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "072",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "071",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:073",
+      "setCode": "TMPFLO",
+      "number": "073",
+      "name": "Munchlax",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Colorless",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/72",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "073",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "072",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Common",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:074",
+      "setCode": "TMPFLO",
+      "number": "074",
+      "name": "Regigigas",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Colorless",
+      "hp": "160",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/73",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "074",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "073",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:075",
+      "setCode": "TMPFLO",
+      "number": "075",
+      "name": "Bonding Sash",
+      "category": "Trainer",
+      "stage": "Tool",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/74",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "075",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "074",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:076",
+      "setCode": "TMPFLO",
+      "number": "076",
+      "name": "Crasher Wake's Fervor",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/76",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "076",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "076",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:077",
+      "setCode": "TMPFLO",
+      "number": "077",
+      "name": "Fighting Arena",
+      "category": "Trainer",
+      "stage": "Stadium",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/78",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "077",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "078",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:078",
+      "setCode": "TMPFLO",
+      "number": "078",
+      "name": "Korrina's Seriousness",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/75",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "078",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "075",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:079",
+      "setCode": "TMPFLO",
+      "number": "079",
+      "name": "Lida",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://www.justinbasil.com/flowing-fists-set-list",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "079",
+          "status": "projected"
+        }
+      ],
+      "rarity": "Preview",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:080",
+      "setCode": "TMPFLO",
+      "number": "080",
+      "name": "Reporter",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/77",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "080",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "077",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Uncommon",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:081",
+      "setCode": "TMPFLO",
+      "number": "081",
+      "name": "Bellsprout",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Grass",
+      "hp": "60",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/79",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "081",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "079",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
     },
     {
       "id": "temp:reveal:0000000000000000000008",
@@ -130,7 +3171,7 @@
       "hp": "110",
       "evolvesFrom": "",
       "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/ninetales-082.jpg",
-      "source": "https://www.kantopost.com/pokemon-tcg/flowing-fists-ninetales-leak/",
+      "source": "https://limitlesstcg.com/cards/jp/M7/80",
       "textEN": "",
       "language": "en",
       "translationStatus": "unofficial",
@@ -138,21 +3179,220 @@
       "weakness": "",
       "resistance": "",
       "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
       "discoveryId": "0000000000000000000008",
       "addedAt": "2026-11-18T10:00:00Z",
-      "updatedAt": "2026-11-18T10:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:00:00Z",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://www.kantopost.com/pokemon-tcg/flowing-fists-ninetales-leak/",
+              "after": "https://limitlesstcg.com/cards/jp/M7/80"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
         "0000000000000000000008"
-      ]
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "082",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "080",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR"
+    },
+    {
+      "id": "temp:reveal:0000000000000000000003",
+      "setCode": "TMPFLO",
+      "number": "083",
+      "name": "Blastoise",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Water",
+      "hp": "170",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/blastoise-083.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/81",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "0000000000000000000003",
+      "addedAt": "2026-11-18T10:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://darkdex.app/blog/flowing-fists-leak-mega-lucario-z-garchomp-z-secret-rares",
+              "after": "https://limitlesstcg.com/cards/jp/M7/81"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "0000000000000000000003"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "083",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "081",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR"
+    },
+    {
+      "id": "temp:flo:084",
+      "setCode": "TMPFLO",
+      "number": "084",
+      "name": "Buizel",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Water",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/82",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "084",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "082",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:085",
+      "setCode": "TMPFLO",
+      "number": "085",
+      "name": "Oranguru",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "120",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/83",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "085",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "083",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:086",
+      "setCode": "TMPFLO",
+      "number": "086",
+      "name": "Hatterene",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Psychic",
+      "hp": "150",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/84",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "086",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "084",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
     },
     {
       "id": "temp:reveal:3bf402908a71864ee802df",
@@ -166,7 +3406,7 @@
       "hp": "80",
       "evolvesFrom": "",
       "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/hawlucha-ir-087.jpg",
-      "source": "https://pika-collect.fr/img/news-images/articles/23a360bf-3c7b-4bc9-a133-2993165bb48b/6.webp",
+      "source": "https://limitlesstcg.com/cards/jp/M7/86",
       "textEN": "",
       "language": "en",
       "translationStatus": "unofficial",
@@ -174,57 +3414,158 @@
       "weakness": "",
       "resistance": "",
       "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
       "discoveryId": "3bf402908a71864ee802df",
       "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://pika-collect.fr/img/news-images/articles/23a360bf-3c7b-4bc9-a133-2993165bb48b/6.webp",
+              "after": "https://limitlesstcg.com/cards/jp/M7/86"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
         "3bf402908a71864ee802df"
-      ]
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "087",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "086",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR"
     },
     {
-      "id": "temp:reveal:70bff64b60c967de7107a9",
+      "id": "temp:flo:088",
       "setCode": "TMPFLO",
-      "number": "097",
-      "name": "Mega Lucario Z ex",
-      "nameJP": "",
+      "number": "088",
+      "name": "Falinks",
       "category": "Pokémon",
-      "stage": "Stage 1",
-      "pokemonType": "Metal",
-      "hp": "330",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-ur-097.jpg",
-      "source": "https://pika-collect.fr/img/news-images/articles/23a360bf-3c7b-4bc9-a133-2993165bb48b/2.webp",
+      "stage": "Basic",
+      "pokemonType": "Fighting",
+      "hp": "90",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/87",
+      "language": "jp",
+      "translationStatus": "jp-only",
       "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
-      "discoveryId": "70bff64b60c967de7107a9",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "088",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "087",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "70bff64b60c967de7107a9"
-      ]
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:089",
+      "setCode": "TMPFLO",
+      "number": "089",
+      "name": "Glimmet",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Darkness",
+      "hp": "70",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/88",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "089",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "088",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:090",
+      "setCode": "TMPFLO",
+      "number": "090",
+      "name": "Persian",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Colorless",
+      "hp": "100",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/89",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "090",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "089",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
     },
     {
       "id": "temp:reveal:b7b6f20a13393252fd02bc",
@@ -238,7 +3579,7 @@
       "hp": "160",
       "evolvesFrom": "",
       "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/regigigas-ir-091.jpg",
-      "source": "https://i.redd.it/sxd8glzr2a2i1.jpeg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/90",
       "textEN": "",
       "language": "en",
       "translationStatus": "unofficial",
@@ -246,21 +3587,121 @@
       "weakness": "",
       "resistance": "",
       "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
       "discoveryId": "b7b6f20a13393252fd02bc",
       "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/sxd8glzr2a2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/90"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
         "b7b6f20a13393252fd02bc"
-      ]
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "091",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "090",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "IR"
+    },
+    {
+      "id": "temp:flo:092",
+      "setCode": "TMPFLO",
+      "number": "092",
+      "name": "Sceptile ex",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Grass",
+      "hp": "310",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/91",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "092",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "091",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:093",
+      "setCode": "TMPFLO",
+      "number": "093",
+      "name": "Floatzel ex",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Water",
+      "hp": "260",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/92",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "093",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "092",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
     },
     {
       "id": "temp:reveal:03f076405a02ea453fe571",
@@ -274,7 +3715,7 @@
       "hp": "270",
       "evolvesFrom": "",
       "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-absol-z-ex-ur-094.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/93",
       "textEN": "",
       "language": "en",
       "translationStatus": "unofficial",
@@ -282,25 +3723,953 @@
       "weakness": "",
       "resistance": "",
       "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
       "sourceSetCode": "FLO",
       "sourceSetName": "Flowing Fists",
       "discoveryId": "03f076405a02ea453fe571",
       "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/93"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
         "03f076405a02ea453fe571"
-      ]
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "094",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "093",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA"
+    },
+    {
+      "id": "temp:flo:095",
+      "setCode": "TMPFLO",
+      "number": "095",
+      "name": "Sigilyph ex",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "210",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/94",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "095",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "094",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:096",
+      "setCode": "TMPFLO",
+      "number": "096",
+      "name": "Mega Glimmora ex",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Darkness",
+      "hp": "320",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/95",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "096",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "095",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:70bff64b60c967de7107a9",
+      "setCode": "TMPFLO",
+      "number": "097",
+      "name": "Mega Lucario Z ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Metal",
+      "hp": "330",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-ur-097.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/96",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "70bff64b60c967de7107a9",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://pika-collect.fr/img/news-images/articles/23a360bf-3c7b-4bc9-a133-2993165bb48b/2.webp",
+              "after": "https://limitlesstcg.com/cards/jp/M7/96"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "70bff64b60c967de7107a9"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "097",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "096",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA"
+    },
+    {
+      "id": "temp:flo:098",
+      "setCode": "TMPFLO",
+      "number": "098",
+      "name": "Togedemaru ex",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Metal",
+      "hp": "170",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/97",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "098",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "097",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:099",
+      "setCode": "TMPFLO",
+      "number": "099",
+      "name": "Mega Garchomp Z ex",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Dragon",
+      "hp": "360",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/98",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "099",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "098",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:100",
+      "setCode": "TMPFLO",
+      "number": "100",
+      "name": "Bonding Sash",
+      "category": "Trainer",
+      "stage": "Tool",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/100",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "100",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "100",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:101",
+      "setCode": "TMPFLO",
+      "number": "101",
+      "name": "Crasher Wake's Fervor",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/102",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "101",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "102",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:102",
+      "setCode": "TMPFLO",
+      "number": "102",
+      "name": "Fighting Arena",
+      "category": "Trainer",
+      "stage": "Stadium",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/104",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "102",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "104",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:17999c0fa9f77a3d5ae69c",
+      "setCode": "TMPFLO",
+      "number": "103",
+      "name": "Korrina's Seriousness",
+      "nameJP": "",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/korrinas-seriousness-ur-103.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/101",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "17999c0fa9f77a3d5ae69c",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/101"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "17999c0fa9f77a3d5ae69c"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "103",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "101",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA"
+    },
+    {
+      "id": "temp:flo:104",
+      "setCode": "TMPFLO",
+      "number": "104",
+      "name": "Pokégear 3.0",
+      "category": "Trainer",
+      "stage": "Item",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/99",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "104",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "099",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:105",
+      "setCode": "TMPFLO",
+      "number": "105",
+      "name": "Reporter",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/103",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "105",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "103",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:106",
+      "setCode": "TMPFLO",
+      "number": "106",
+      "name": "Magnetic Metal Energy",
+      "category": "Energy",
+      "stage": "Special Energy",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/107",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "106",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "107",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:107",
+      "setCode": "TMPFLO",
+      "number": "107",
+      "name": "Shadowy Darkness Energy",
+      "category": "Energy",
+      "stage": "Special Energy",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/106",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "107",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "106",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:108",
+      "setCode": "TMPFLO",
+      "number": "108",
+      "name": "Telepathic Psychic Energy",
+      "category": "Energy",
+      "stage": "Special Energy",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/105",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "108",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "105",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "FA",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:109",
+      "setCode": "TMPFLO",
+      "number": "109",
+      "name": "Mega Absol Z ex",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "270",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/108",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "109",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "108",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "SIR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:110",
+      "setCode": "TMPFLO",
+      "number": "110",
+      "name": "Sigilyph ex",
+      "category": "Pokémon",
+      "stage": "Basic",
+      "pokemonType": "Psychic",
+      "hp": "210",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/109",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "110",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "109",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "SIR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:0000000000000000000001",
+      "setCode": "TMPFLO",
+      "number": "111",
+      "name": "Mega Lucario Z ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Metal",
+      "hp": "330",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-111.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/110",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "0000000000000000000001",
+      "addedAt": "2026-11-18T10:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://darkdex.app/blog/flowing-fists-leak-mega-lucario-z-garchomp-z-secret-rares",
+              "after": "https://limitlesstcg.com/cards/jp/M7/110"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "0000000000000000000001"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "111",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "110",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "SIR"
+    },
+    {
+      "id": "temp:reveal:0000000000000000000002",
+      "setCode": "TMPFLO",
+      "number": "112",
+      "name": "Mega Garchomp Z ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Stage 2",
+      "pokemonType": "Dragon",
+      "hp": "360",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-garchomp-z-ex-112.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/111",
+      "textEN": "",
+      "language": "en",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "0000000000000000000002",
+      "addedAt": "2026-11-18T10:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://darkdex.app/blog/flowing-fists-leak-mega-lucario-z-garchomp-z-secret-rares",
+              "after": "https://limitlesstcg.com/cards/jp/M7/111"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "0000000000000000000002"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "112",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "111",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "SIR"
+    },
+    {
+      "id": "temp:flo:113",
+      "setCode": "TMPFLO",
+      "number": "113",
+      "name": "Crasher Wake's Fervor",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/113",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "113",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "113",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "SIR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:flo:114",
+      "setCode": "TMPFLO",
+      "number": "114",
+      "name": "Korrina's Seriousness",
+      "category": "Trainer",
+      "stage": "Supporter",
+      "pokemonType": "",
+      "hp": "",
+      "image": "",
+      "source": "https://limitlesstcg.com/cards/jp/M7/112",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "textEN": "",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "114",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "112",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "SIR",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "temp:reveal:717e426b251aa2fb4e92f9",
+      "setCode": "TMPFLO",
+      "number": "115",
+      "name": "Mega Lucario Z ex",
+      "nameJP": "",
+      "category": "Pokémon",
+      "stage": "Stage 1",
+      "pokemonType": "Metal",
+      "hp": "330",
+      "evolvesFrom": "",
+      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-gold-115.jpg",
+      "source": "https://limitlesstcg.com/cards/jp/M7/114",
+      "textEN": "",
+      "language": "other",
+      "translationStatus": "unofficial",
+      "translationSource": "",
+      "weakness": "",
+      "resistance": "",
+      "retreatCost": "",
+      "releaseJP": "2026-11-27",
+      "releaseEN": "2027-02-06",
+      "sourceSetCode": "FLO",
+      "sourceSetName": "Flowing Fists",
+      "discoveryId": "717e426b251aa2fb4e92f9",
+      "addedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
+      "status": "provisional",
+      "reviewState": "accepted-temp",
+      "lastCheckedAt": "2026-12-17T00:00:00Z",
+      "translationHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "source",
+              "label": "Checklist reconciliation",
+              "before": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+              "after": "https://limitlesstcg.com/cards/jp/M7/114"
+            }
+          ]
+        }
+      ],
+      "discoveryIds": [
+        "717e426b251aa2fb4e92f9"
+      ],
+      "printingAliases": [
+        {
+          "setCode": "FLO",
+          "number": "115",
+          "status": "projected"
+        },
+        {
+          "setCode": "M7",
+          "number": "114",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "GOLD"
     },
     {
       "id": "temp:reveal:bb9d41df2997495f9f05ef",
-      "setCode": "TMPFLO",
+      "setCode": "TMPFLOLEAK",
       "number": "110",
       "name": "Mega Absol Z ex",
       "nameJP": "",
@@ -320,59 +4689,37 @@
       "retreatCost": "",
       "releaseJP": "",
       "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
+      "sourceSetCode": "",
+      "sourceSetName": "Flowing Fists — original unresolved leak",
       "discoveryId": "bb9d41df2997495f9f05ef",
       "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
       "lastCheckedAt": "2026-11-18T10:55:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "setCode",
+              "label": "Unresolved printing number",
+              "before": "TMPFLO",
+              "after": "TMPFLOLEAK"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
         "bb9d41df2997495f9f05ef"
-      ]
-    },
-    {
-      "id": "temp:reveal:17999c0fa9f77a3d5ae69c",
-      "setCode": "TMPFLO",
-      "number": "103",
-      "name": "Korrina's Seriousness",
-      "nameJP": "",
-      "category": "Trainer",
-      "stage": "Supporter",
-      "pokemonType": "",
-      "hp": "",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/korrinas-seriousness-ur-103.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "17999c0fa9f77a3d5ae69c",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "17999c0fa9f77a3d5ae69c"
-      ]
+      ],
+      "printingAliases": []
     },
     {
       "id": "temp:reveal:52fbd1bbcc7dd0f7577256",
-      "setCode": "TMPFLO",
+      "setCode": "TMPFLOLEAK",
       "number": "113",
       "name": "Korrina's Seriousness",
       "nameJP": "",
@@ -392,272 +4739,65 @@
       "retreatCost": "",
       "releaseJP": "",
       "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
+      "sourceSetCode": "",
+      "sourceSetName": "Flowing Fists — original unresolved leak",
       "discoveryId": "52fbd1bbcc7dd0f7577256",
       "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
       "lastCheckedAt": "2026-11-18T10:55:00Z",
       "translationHistory": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "at": "2026-12-17T00:00:00Z",
+          "source": "https://www.justinbasil.com/flowing-fists-set-list",
+          "changes": [
+            {
+              "field": "setCode",
+              "label": "Unresolved printing number",
+              "before": "TMPFLO",
+              "after": "TMPFLOLEAK"
+            }
+          ]
+        }
+      ],
       "discoveryIds": [
         "52fbd1bbcc7dd0f7577256"
-      ]
+      ],
+      "printingAliases": []
     },
     {
-      "id": "temp:reveal:f18da42be3591286bb4d77",
-      "setCode": "TMPFLO",
-      "number": "055",
-      "name": "Mega Glimmora ex",
-      "nameJP": "",
-      "category": "Pokémon",
-      "stage": "Stage 1",
-      "pokemonType": "Darkness",
-      "hp": "320",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-glimmora-ex-055.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "f18da42be3591286bb4d77",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "f18da42be3591286bb4d77"
-      ]
-    },
-    {
-      "id": "temp:reveal:da1a7bbe3b2f8c83e4e5f2",
-      "setCode": "TMPFLO",
-      "number": "022",
-      "name": "Mega Tatsugiri ex",
-      "nameJP": "",
-      "category": "Pokémon",
-      "stage": "Basic",
-      "pokemonType": "Water",
-      "hp": "260",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-tatsugiri-ex-022.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "da1a7bbe3b2f8c83e4e5f2",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "da1a7bbe3b2f8c83e4e5f2"
-      ]
-    },
-    {
-      "id": "temp:reveal:cac875ba4edd2845bd2195",
-      "setCode": "TMPFLO",
-      "number": "032",
-      "name": "Sigilyph ex",
-      "nameJP": "",
-      "category": "Pokémon",
-      "stage": "Basic",
-      "pokemonType": "Psychic",
-      "hp": "210",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/sigilyph-ex-032.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "cac875ba4edd2845bd2195",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "cac875ba4edd2845bd2195"
-      ]
-    },
-    {
-      "id": "temp:reveal:a76b8905505cb6c781b462",
-      "setCode": "TMPFLO",
-      "number": "045",
+      "id": "temp:m7:085",
+      "setCode": "TMPAURASEEKER",
+      "number": "085",
       "name": "Riolu",
-      "nameJP": "",
       "category": "Pokémon",
       "stage": "Basic",
       "pokemonType": "Fighting",
       "hp": "80",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/riolu-045.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
+      "image": "",
       "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "a76b8905505cb6c781b462",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
+      "source": "https://limitlesstcg.com/cards/jp/M7/85",
+      "sourceSetCode": "M7",
+      "sourceSetName": "Aura Seeker",
+      "language": "jp",
+      "translationStatus": "jp-only",
+      "releaseJP": "2026-11-27",
+      "printingAliases": [
+        {
+          "setCode": "M7",
+          "number": "085",
+          "status": "japanese-printed"
+        }
+      ],
+      "rarity": "Art Rare",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "updatedAt": "2026-12-17T00:00:00Z",
       "status": "provisional",
       "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "a76b8905505cb6c781b462"
-      ]
-    },
-    {
-      "id": "temp:reveal:ae89b7a6504fd39697ac43",
-      "setCode": "TMPFLO",
-      "number": "058",
-      "name": "Mega Lucario Z ex",
-      "nameJP": "",
-      "category": "Pokémon",
-      "stage": "Stage 1",
-      "pokemonType": "Metal",
-      "hp": "330",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-058.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "ae89b7a6504fd39697ac43",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "ae89b7a6504fd39697ac43"
-      ]
-    },
-    {
-      "id": "temp:reveal:d121588861b0fe6dda5f57",
-      "setCode": "TMPFLO",
-      "number": "060",
-      "name": "Togedemaru ex",
-      "nameJP": "",
-      "category": "Pokémon",
-      "stage": "Basic",
-      "pokemonType": "Metal",
-      "hp": "170",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/togedemaru-ex-060.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "en",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "d121588861b0fe6dda5f57",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "d121588861b0fe6dda5f57"
-      ]
-    },
-    {
-      "id": "temp:reveal:717e426b251aa2fb4e92f9",
-      "setCode": "TMPFLO",
-      "number": "115",
-      "name": "Mega Lucario Z ex",
-      "nameJP": "",
-      "category": "Pokémon",
-      "stage": "Stage 1",
-      "pokemonType": "Metal",
-      "hp": "330",
-      "evolvesFrom": "",
-      "image": "https://mute-dust-0d50.forcoin99.workers.dev/assets/flowing-fists-leaks/cards/mega-lucario-z-ex-gold-115.jpg",
-      "source": "https://i.redd.it/e6l99idvsb2i1.jpeg",
-      "textEN": "",
-      "language": "other",
-      "translationStatus": "unofficial",
-      "translationSource": "",
-      "weakness": "",
-      "resistance": "",
-      "retreatCost": "",
-      "releaseJP": "",
-      "releaseEN": "",
-      "sourceSetCode": "FLO",
-      "sourceSetName": "Flowing Fists",
-      "discoveryId": "717e426b251aa2fb4e92f9",
-      "addedAt": "2026-11-18T10:55:00Z",
-      "updatedAt": "2026-11-18T10:55:00Z",
-      "status": "provisional",
-      "reviewState": "accepted-temp",
-      "lastCheckedAt": "2026-11-18T10:55:00Z",
-      "translationHistory": [],
-      "revisionHistory": [],
-      "discoveryIds": [
-        "717e426b251aa2fb4e92f9"
-      ]
+      "lastCheckedAt": "2026-12-17T00:00:00Z"
     }
   ],
-  "note": "Shared, reviewed TEMP records. Provisional cards are not official English Master DB records or tournament-legal claims. Personal tags, private notes and browser drafts are excluded."
+  "note": "Practice-only prospective Flowing Fists numbering; Japanese aliases reference released Aura Seeker. Original unresolved leak IDs retained separately. New entries have metadata and source references, not reproduced artwork or rules text."
 }
