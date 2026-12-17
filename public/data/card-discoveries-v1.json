@@ -1,6 +1,6 @@
 {
   "schema": "tcg-lab-card-discovery-feed-v1",
-  "generated_at": "2026-12-16T23:01:15Z",
+  "generated_at": "2026-12-17T05:43:07Z",
   "source_note": "Unverified staged discoveries only. The authoritative Card DB is separate.",
   "candidates": [
     {
@@ -24,7 +24,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "PokéBeach structured spoiler; translation is provisional, no English release/regulation verified. Article: “Heroic Charge Tins” Revealed for February Featuring Pikachu ex, Eevee ex, and Mega Rayquaza ex!",
-      "discovered_at": "2026-12-16T23:01:12Z",
+      "discovered_at": "2026-12-17T05:43:04Z",
       "name": "Eevee ex",
       "category": "",
       "stage": "Basic",
@@ -70,7 +70,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "PokéBeach structured spoiler; translation is provisional, no English release/regulation verified. Article: “Heroic Charge Tins” Revealed for February Featuring Pikachu ex, Eevee ex, and Mega Rayquaza ex!",
-      "discovered_at": "2026-12-16T23:01:12Z",
+      "discovered_at": "2026-12-17T05:43:04Z",
       "name": "Pikachu ex",
       "category": "",
       "stage": "Basic",
@@ -108,7 +108,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Article identified but no structured card-spoiler blocks: “Legend of the Silver Ocean” All 132 Cards Revealed from “Pocket!”",
-      "discovered_at": "2026-12-16T23:01:10Z",
+      "discovered_at": "2026-12-17T05:43:02Z",
       "source_published_at": "Tue, 15 Dec 2026 17:36:00 GMT"
     },
     {
@@ -163,7 +163,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Article identified but no structured card-spoiler blocks: “Legend of the Silver Ocean” Revealed for “Pocket” Starring Lugia ex!",
-      "discovered_at": "2026-12-16T23:01:13Z",
+      "discovered_at": "2026-12-17T05:43:05Z",
       "source_published_at": "Tue, 01 Dec 2026 06:26:00 GMT"
     },
     {
@@ -4262,7 +4262,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Article identified but no structured card-spoiler blocks: Pokemon Center TCG Merchandise Revealed for December!",
-      "discovered_at": "2026-12-16T23:01:11Z",
+      "discovered_at": "2026-12-17T05:43:03Z",
       "source_published_at": "Sat, 05 Dec 2026 13:19:00 GMT"
     },
     {
@@ -4274,7 +4274,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Article identified but no structured card-spoiler blocks: Pokemon ex★ Series Set Sizes Revealed — A Return to Huge Sets?!",
-      "discovered_at": "2026-12-16T23:01:14Z",
+      "discovered_at": "2026-12-17T05:43:06Z",
       "source_published_at": "Mon, 30 Nov 2026 09:19:00 GMT"
     },
     {
@@ -4387,7 +4387,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Vulpix",
       "card_number": "12",
       "image_url": "https://www.pokemonproxies.com/assets/7a-012-Vulpix-nUSXUwQA.png"
@@ -4401,7 +4401,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Wooper",
       "card_number": "17",
       "image_url": "https://www.pokemonproxies.com/assets/7a-017-Wooper-DtCBjc5h.png"
@@ -4415,7 +4415,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Pawmo",
       "card_number": "24",
       "image_url": "https://www.pokemonproxies.com/assets/7a-024-Pawmo-DHa6UwFf.png"
@@ -4429,7 +4429,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Pawmot",
       "card_number": "25",
       "image_url": "https://www.pokemonproxies.com/assets/7a-025-Pawmot-lvQomEQ8.png"
@@ -4443,7 +4443,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Meditite",
       "card_number": "28",
       "image_url": "https://www.pokemonproxies.com/assets/7a-028-Meditite-DW37RmaT.png"
@@ -4457,7 +4457,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler, pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Ninetales",
       "card_number": "13",
       "image_url": "https://www.pokemonproxies.com/assets/7a-013-Ninetales-BK0VBaGv.png"
@@ -4471,7 +4471,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler, pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Quagsire",
       "card_number": "18",
       "image_url": "https://www.pokemonproxies.com/assets/7a-018-Quagsire-_BGsSFMD.png"
@@ -4485,7 +4485,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler, pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Buizel",
       "card_number": "19",
       "image_url": "https://www.pokemonproxies.com/assets/7a-019-Buizel-BTAS_D7C.png"
@@ -4499,7 +4499,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler, pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Floatzel ex",
       "card_number": "20",
       "image_url": "https://www.pokemonproxies.com/assets/7a-020-Floatzel_ex-Z4gbp_u-.png"
@@ -4513,7 +4513,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Pawmi",
       "card_number": "23",
       "image_url": "https://www.pokemonproxies.com/assets/7a-023-Pawmi-CCMJgCTJ.png"
@@ -4527,7 +4527,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokebeach-card-spoiler, pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Medicham",
       "card_number": "29",
       "image_url": "https://www.pokemonproxies.com/assets/7a-029-Medicham-BNWL5p81.png"
@@ -4541,7 +4541,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.. Possible cross-source overlap (pokemonproxies-artwork); confirm the actual set and printing before combining.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Mega Absol Z ex",
       "card_number": "30",
       "image_url": "https://www.pokemonproxies.com/assets/7a-030-Mega_Absol_Z_ex-BoHNRIoo.png"
@@ -4555,7 +4555,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Bellsprout",
       "card_number": "1",
       "image_url": "https://www.pokemonproxies.com/assets/7a-001-Bellsprout-tHveO2TU.png"
@@ -4569,7 +4569,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Weepinbell",
       "card_number": "2",
       "image_url": "https://www.pokemonproxies.com/assets/7a-002-Weepinbell-u_0o2XQs.png"
@@ -4583,7 +4583,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Victreebel",
       "card_number": "3",
       "image_url": "https://www.pokemonproxies.com/assets/7a-003-Victreebel-2lfzyO_n.png"
@@ -4597,7 +4597,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Yanma",
       "card_number": "4",
       "image_url": "https://www.pokemonproxies.com/assets/7a-004-Yanma-DnAe0DaZ.png"
@@ -4611,7 +4611,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Yanmega",
       "card_number": "5",
       "image_url": "https://www.pokemonproxies.com/assets/7a-005-Yanmega-Di49zD4p.png"
@@ -4625,7 +4625,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Treecko",
       "card_number": "6",
       "image_url": "https://www.pokemonproxies.com/assets/7a-006-Treecko-C4Sfss25.png"
@@ -4639,7 +4639,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Grovyle",
       "card_number": "7",
       "image_url": "https://www.pokemonproxies.com/assets/7a-007-Grovyle-DW5Gx9oh.png"
@@ -4653,7 +4653,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Sceptile ex",
       "card_number": "8",
       "image_url": "https://www.pokemonproxies.com/assets/7a-008-Sceptile_ex-Dnmjd1DG.png"
@@ -4667,7 +4667,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Karrablast",
       "card_number": "9",
       "image_url": "https://www.pokemonproxies.com/assets/7a-009-Karrablast-B7fG6taI.png"
@@ -4681,7 +4681,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Shelmet",
       "card_number": "10",
       "image_url": "https://www.pokemonproxies.com/assets/7a-010-Shelmet-B2rh3tPM.png"
@@ -4695,7 +4695,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Accelgor",
       "card_number": "11",
       "image_url": "https://www.pokemonproxies.com/assets/7a-011-Accelgor-Dk5Zf1eX.png"
@@ -4709,7 +4709,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Squirtle",
       "card_number": "14",
       "image_url": "https://www.pokemonproxies.com/assets/7a-014-Squirtle-DjEk8puC.png"
@@ -4723,7 +4723,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Wartortle",
       "card_number": "15",
       "image_url": "https://www.pokemonproxies.com/assets/7a-015-Wartortle-yi3U12HH.png"
@@ -4737,7 +4737,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Blastoise",
       "card_number": "16",
       "image_url": "https://www.pokemonproxies.com/assets/7a-016-Blastoise-DNVNdcJG.png"
@@ -4751,7 +4751,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Cryogonal",
       "card_number": "21",
       "image_url": "https://www.pokemonproxies.com/assets/7a-021-Cryogonal-CPuHaCD0.png"
@@ -4765,7 +4765,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Oricorio",
       "card_number": "22",
       "image_url": "https://www.pokemonproxies.com/assets/7a-022-Oricorio-B8Yrudm-.png"
@@ -4779,7 +4779,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Natu",
       "card_number": "26",
       "image_url": "https://www.pokemonproxies.com/assets/7a-026-Natu-BRyjxq0O.png"
@@ -4793,7 +4793,7 @@
       "source_verified": false,
       "artwork_verified": false,
       "review_note": "Unverified translated proxy artwork (group 7a). Set identity, language and gameplay text MUST be reviewed.",
-      "discovered_at": "2026-12-16T23:01:15Z",
+      "discovered_at": "2026-12-17T05:43:07Z",
       "name": "Xatu",
       "card_number": "27",
       "image_url": "https://www.pokemonproxies.com/assets/7a-027-Xatu-DX9l-QQJ.png"
