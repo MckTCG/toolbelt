@@ -10,6 +10,12 @@ on:
       - public/card-intake-loupe.mjs
       - public/temp-intake-core.mjs
       - public/temp-central-core.mjs
+      - public/preview-printing-core.mjs
+      - public/deck-core.mjs
+      - public/deck-viewer*.mjs
+      - public/proxy-import-core.mjs
+      - public/_headers
+      - scripts/test-preview-expansion.mjs
       - public/data/temp-catalog-v1.json
       - public/card-db.html
       - public/deck-builder.mjs
@@ -32,6 +38,12 @@ on:
       - public/card-intake-loupe.mjs
       - public/temp-intake-core.mjs
       - public/temp-central-core.mjs
+      - public/preview-printing-core.mjs
+      - public/deck-core.mjs
+      - public/deck-viewer*.mjs
+      - public/proxy-import-core.mjs
+      - public/_headers
+      - scripts/test-preview-expansion.mjs
       - public/data/temp-catalog-v1.json
       - public/card-db.html
       - public/deck-builder.mjs
@@ -61,6 +73,11 @@ jobs:
       - run: node scripts/test-temp-intake-bulk.mjs
       - run: node scripts/test-central-temp.mjs
       - run: node scripts/test-deck-builder.mjs
+      - run: node scripts/test-preview-expansion.mjs
+      - run: node scripts/test-deck-viewer-import.mjs
+      - run: node scripts/test-opening-hand-core.mjs
+      - run: node scripts/test-opening-card-identity.mjs
+      - run: node scripts/test-proxy-native.mjs
       - run: node scripts/test-tagger-master-access.mjs
   browser-intake:
     runs-on: ubuntu-latest

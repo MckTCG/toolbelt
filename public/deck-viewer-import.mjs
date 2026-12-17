@@ -1,6 +1,7 @@
 // Viewer-only import adapter. Never inserts unknown printings into the Master Card DB.
 // Deck text from Limitless / PTCGL may reference newer printings than our catalogue.
 import {normalizeName,mergeLines} from './deck-core.mjs';
+import {matchesPrinting,isPreviewCode} from './preview-printing-core.mjs';
 
 const BASIC_ENERGY=/^(?:(?:basic)\s+)?(grass|fire|water|lightning|psychic|fighting|darkness|metal)\s+energy$/i;
 const section=/^(Pok[eé]mon|Trainers?|Energ(?:y|ies))\s*(?:[:：–-]\s*|\(\s*|\s+)?\d*\s*\)?\s*$/i;
@@ -53,10 +54,10 @@ function fallbackRow(name,set,num,qty,sectionType,candidates){
  const meta=inferMetadata(name,set,num,sectionType,candidates);
  const uid='viewer:'+encodeURIComponent(key(set,num,name)).slice(0,118);
  const pid=uid+':printing';
- const img=printArt(set,num);
+ const img=isPreviewCode(set)?'':printArt(set,num);
  const snapshot={entity_id:uid,name,card_type:meta.card_type,stage:meta.stage,subtypes:meta.subtypes,
    basic_energy_type:meta.basic_energy_type,pokemon_types:'',hp:'',combined_text:'',
-   importFallback:true,printings:[{printing_id:pid,set_code:set||'UNKNOWN',card_number:num||'?',image_url:img,image_fallbacks:artFallback(set,num)}]};
+   importFallback:true,temp:isPreviewCode(set),printings:[{printing_id:pid,set_code:set||'UNKNOWN',card_number:num||'?',image_url:img,image_fallbacks:isPreviewCode(set)?[]:artFallback(set,num)}]};
  return {entityId:uid,printingId:pid,qty,snapshot};
 }
 export function parseViewerDeck(text,catalog) {
@@ -80,8 +81,9 @@ export function parseViewerDeck(text,catalog) {
    if(withPrinting){name=withPrinting[1].trim();set=toSet(withPrinting[2]);num=toNum(withPrinting[3])}
    if(!name){errors.push('Missing card name: '+line);continue}
    const choices=all.filter(c=>nameKey(c.name)===nameKey(name));
-   const exact= set ? choices.flatMap(c=>(c.printings||[]).filter(p=>toSet(p.set_code)===set&&toNum(p.card_number)===num).map(p=>({c,p}))) : [];
+   const exact= set ? choices.flatMap(c=>(c.printings||[]).filter(p=>matchesPrinting(p,set,num)).map(p=>({c,p}))) : [];
    // Exact edition takes precedence. Unspecified printing can use the first known variant.
+   if(exact.length>1){errors.push('Ambiguous printing: '+line);continue}
    let candidate=exact[0];
    if(!candidate&&!set&&choices.length===1&&choices[0].printings?.length)candidate={c:choices[0],p:choices[0].printings[0]};
    if(candidate){

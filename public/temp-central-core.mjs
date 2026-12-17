@@ -13,7 +13,7 @@ const norm=v=>str(v,200).normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
 const LIST_KEYS=['id','setCode','number','name','nameJP','category','stage','pokemonType','hp',
   'evolvesFrom','image','source','textEN','language','translationStatus','translationSource',
   'weakness','resistance','retreatCost','releaseJP','releaseEN','sourceSetCode','sourceSetName',
-  'discoveryId','addedAt','updatedAt','status','reviewState','lastCheckedAt'];
+  'rarity','discoveryId','addedAt','updatedAt','status','reviewState','lastCheckedAt'];
 const SET_KEYS=['code','name','createdAt','provisional'];
 const PUBLIC_ENUMS={
   category:new Set(['Pokémon','Trainer','Energy']),
@@ -35,6 +35,14 @@ function cleanRecord(row){
   if(out.source&&!safeURL(out.source))throw Error('Card source must be HTTPS');
   if(out.translationSource&&!safeURL(out.translationSource))throw Error('Translation source must be HTTPS');
   for(const key of ['image','source','translationSource'])out[key]=safeURL(out[key]);
+  // Aliases are printing-level references, not card identity or legality.
+  if(row.printingAliases!=null&&!Array.isArray(row.printingAliases))throw Error('Invalid printing aliases');
+  out.printingAliases=(row.printingAliases||[]).map(a=>{
+    const setCode=str(a?.setCode,40).toUpperCase(),number=str(a?.number,20),status=str(a?.status,30);
+    if(!/^[A-Z0-9-]{2,40}$/.test(setCode)||!/^\d{1,4}[a-z]?$/i.test(number)||
+      !['projected','confirmed-preview','japanese-printed'].includes(status))throw Error('Invalid printing alias');
+    return {setCode,number,status};
+  });
   out.status='provisional';out.reviewState='accepted-temp';
   out.translationHistory=Array.isArray(row.translationHistory)?row.translationHistory.slice(-30).map(h=>({
     at:str(h.at,40),kind:str(h.kind,32),source:safeURL(h.source),text:str(h.text,9000)
@@ -70,8 +78,13 @@ export function parseCentralTemp(raw){
   unique(sets,'code');unique(cards,'id');
   const setCodes=new Set(sets.map(x=>x.code));
   for(const c of cards)if(!setCodes.has(c.setCode))throw Error('Missing TEMP set: '+c.setCode);
-  const printing=new Set();
+  const printing=new Set(), aliases=new Set();
   for(const c of cards) {
+    for(const a of c.printingAliases){
+      const key=a.setCode+'#'+a.number.replace(/^0+(?=\d)/,'');
+      if(aliases.has(key))throw Error('Duplicate TEMP alias: '+key);
+      aliases.add(key);
+    }
     const n=str(c.number).replace(/^0+(?=\d)/,'');
     if(!n)continue;
     const key=c.setCode+'#'+n;

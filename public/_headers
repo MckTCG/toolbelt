@@ -10,3 +10,9 @@
   Access-Control-Allow-Origin: *
   Access-Control-Expose-Headers: ETag
   Cache-Control: public, max-age=0, must-revalidate
+
+# Shared metadata feed for read-only companion tools on different origins.
+/data/temp-catalog-v1.json
+  Access-Control-Allow-Origin: *
+  Access-Control-Expose-Headers: ETag
+  Cache-Control: public, max-age=0, must-revalidate
