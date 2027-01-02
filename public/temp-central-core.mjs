@@ -43,6 +43,19 @@ function cleanRecord(row){
       !['projected','confirmed-preview','japanese-printed'].includes(status))throw Error('Invalid printing alias');
     return {setCode,number,status};
   });
+  // Exact Japanese M7 printing artwork is distinct from projected English FLO artwork.
+  // No inferred image URLs: only explicit reviewed-branch mappings survive parsing.
+  if(row.m7Artwork!=null&&(typeof row.m7Artwork!=='object'||Array.isArray(row.m7Artwork)))
+    throw Error('Invalid Japanese M7 artwork map');
+  out.m7Artwork={};
+  const jpAliases=new Set(out.printingAliases.filter(a=>a.setCode==='M7').map(a=>a.number.padStart(3,'0')));
+  for(const [number,url] of Object.entries(row.m7Artwork||{})){
+    if(!/^\\d{3}$/.test(number)||!jpAliases.has(number))throw Error('Unmatched M7 artwork number: '+number);
+    const secure=safeURL(url);
+    if(!secure||!new URL(secure).pathname.endsWith('/'+number+'.jpg'))
+      throw Error('M7 artwork URL mismatches card number: '+number);
+    out.m7Artwork[number]=secure;
+  }
   out.status='provisional';out.reviewState='accepted-temp';
   out.translationHistory=Array.isArray(row.translationHistory)?row.translationHistory.slice(-30).map(h=>({
     at:str(h.at,40),kind:str(h.kind,32),source:safeURL(h.source),text:str(h.text,9000)
