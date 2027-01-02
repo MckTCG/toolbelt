@@ -15,7 +15,10 @@ export function combineCatalog(standard,dbStore={}){
  if(!Array.isArray(standard?.entities)||!Array.isArray(standard?.sets))throw Error('Invalid Card DB catalogue.');
  const tempSets=new Set((dbStore.tempSets||[]).filter(s=>s?.code&&s.code!=='TMPDELTAREIGN').map(s=>s.code));
  const temp=(dbStore.tempCards||[]).filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&tempSets.has(r.setCode)).map(r=>tempEntity(r));
- return {cards:[...standard.entities,...temp],sets:[...standard.sets.map(s=>({code:s.set_code,name:s.name})),...(dbStore.tempSets||[]).filter(s=>tempSets.has(s.code)).map(s=>({code:s.code,name:'TEMP — '+s.name}))]};
+ const sets=[...standard.sets.map(s=>({code:s.set_code,name:s.name})),...(dbStore.tempSets||[]).filter(s=>tempSets.has(s.code)).map(s=>({code:s.code,name:'TEMP — '+s.name}))];
+ if(temp.some(c=>c.printings.some(p=>p.set_code==='M7'))&&!sets.some(s=>s.code==='M7'))
+   sets.push({code:'M7',name:'Aura Seeker — Japanese printings (provisional)'});
+ return {cards:[...standard.entities,...temp],sets};
 }
 export function subtypeOf(c){
  if(c.card_type==='Energy')return isBasicEnergy(c)?'Basic':'Special';
