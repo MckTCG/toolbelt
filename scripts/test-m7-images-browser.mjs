@@ -49,7 +49,7 @@ try{
  console.log('PASS 114/114 actual Japanese M7 images decoded in Chromium with exact printing IDs '+JSON.stringify(result.sample));
  // Exercise the real Proxy Workshop importer, not just its shared data adapter.
  // Route candidate production URLs to staged branch files for pre-merge tests.
- await page.route(/\\/card-images\\/m7-(official|secret-stage)\\/\\d{3}\\.jpg/,async route=>{
+ await page.route(/\/card-images\/m7-(official|secret-stage)\/\d{3}\.jpg/,async route=>{
    const u=new URL(route.request().url()),f=path.resolve(ROOT,'.'+u.pathname);
    if(!f.startsWith(ROOT+path.sep)||!fs.existsSync(f)){
      await route.fulfill({status:404,body:'staged artwork not found'});return;
