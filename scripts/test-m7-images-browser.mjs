@@ -72,5 +72,23 @@ try{
  await tile.locator('[data-quick-qty="1"]').click();
  await page.waitForFunction(()=>window.__proxyQueue?.groups().length===1);
  console.log('PASS real Proxy Workshop: Japanese M7 set filter, #057 card identity, rendered art, 1-card print queue.');
+ // Deck Builder: exact Japanese edition and art from the actual UI.
+ await page.goto(base+'/deck-builder.html',{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>[...document.querySelectorAll('#setFilter option')].some(o=>o.value==='M7'));
+ await page.locator('#setFilter').selectOption('M7');
+ await page.locator('#search').fill('057');
+ await page.waitForFunction(()=>document.querySelectorAll('#cardResults [data-add]').length===1);
+ if(!(await page.locator('#cardResults').textContent()).includes('Mega Lucario Z ex'))
+   throw Error('Deck Builder M7 057 incorrect match');
+ const builderArt=page.locator('#cardResults .tile img').first();
+ await builderArt.evaluate(img=>img.decode());
+ if((await builderArt.evaluate(img=>img.naturalWidth))<350)
+   throw Error('Deck Builder image missing');
+ await page.locator('#cardResults [data-add]').first().click();
+ const stored=await page.evaluate(()=>JSON.parse(localStorage.getItem('tcg-lab-deck-builder-draft-v1')));
+ if(stored.deck.rows.length!==1||!stored.deck.rows[0].printingId.endsWith(':M7:057'))
+   throw Error('Japanese exact printing ID not saved in Deck Builder');
+ console.log('PASS Deck Builder: M7 #057 correct edition, visible image, saved exact-printing ID.');
+
 
 }finally{await browser.close();await new Promise(resolve=>srv.close(resolve))}
