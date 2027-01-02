@@ -1,0 +1,30 @@
+name: Audit M7 image identity and catalogue mapping
+on:
+  push:
+    branches:
+      - workstream/m7-image-recovery-20270101
+    paths:
+      - scripts/audit-m7-image-identities.mjs
+      - .github/workflows/m7-identity-audit.yml
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify source provenance, byte integrity and all 114 M7 aliases
+        run: node scripts/audit-m7-image-identities.mjs
+      - name: Save audit report to review branch
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data/m7-image-identity-audit.json
+          if git diff --cached --quiet; then echo 'No audit changes'; else
+            git commit -m 'Record 114-printing M7 artwork source audit'
+            git push origin HEAD:workstream/m7-image-recovery-20270101
+          fi
