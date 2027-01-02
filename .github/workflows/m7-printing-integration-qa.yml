@@ -8,6 +8,7 @@ on:
       - public/preview-printing-core.mjs
       - public/temp-central-core.mjs
       - scripts/test-preview-expansion.mjs
+      - scripts/test-m7-images-browser.mjs
       - .github/workflows/m7-printing-integration-qa.yml
 permissions:
   contents: read
@@ -27,3 +28,7 @@ jobs:
         run: node scripts/test-deck-builder.mjs
       - name: Existing Deck Viewer import tests
         run: node scripts/test-deck-viewer-import.mjs
+      - name: Install Chromium test harness
+        run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - name: Decode and inspect all 114 Japanese images in a real browser
+        run: node scripts/test-m7-images-browser.mjs
