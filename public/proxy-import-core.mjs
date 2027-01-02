@@ -31,7 +31,8 @@ export function matchCard(c,filters={}){
  if(subtype==='Pokémon ex'){if(c.card_type!=='Pokémon'||!/\bex\b/i.test(c.name||''))return false}
  else if(subtype&&subtypeOf(c)!==subtype)return false;
  if(!q)return true;
- const search=[c.name,c.combined_text,c.pokemon_types,...(c.printings||[]).map(p=>[p.set_code,p.card_number,p.rarity].join(' '))].join(' ');
+ const scoped=set?(c.printings||[]).filter(p=>p.set_code===set):(c.printings||[]);
+ const search=[c.name,c.combined_text,c.pokemon_types,...scoped.map(p=>[p.set_code,p.card_number,p.rarity].join(' '))].join(' ');
  return normalizeName(search).includes(q);
 }
 export function findPrinting(c,printingId,setCode=''){
