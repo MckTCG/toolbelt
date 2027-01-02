@@ -47,4 +47,30 @@ try{
  if(result.count!==114||result.failures.length||result.duplicatePrintingIds||result.rendered!==114)
    throw Error('M7 browser image validation failed: '+JSON.stringify(result));
  console.log('PASS 114/114 actual Japanese M7 images decoded in Chromium with exact printing IDs '+JSON.stringify(result.sample));
+ // Exercise the real Proxy Workshop importer, not just its shared data adapter.
+ // Route candidate production URLs to staged branch files for pre-merge tests.
+ await page.route(/\\/card-images\\/m7-(official|secret-stage)\\/\\d{3}\\.jpg/,async route=>{
+   const u=new URL(route.request().url()),f=path.resolve(ROOT,'.'+u.pathname);
+   if(!f.startsWith(ROOT+path.sep)||!fs.existsSync(f)){
+     await route.fulfill({status:404,body:'staged artwork not found'});return;
+   }
+   await route.fulfill({status:200,contentType:'image/jpeg',body:fs.readFileSync(f)});
+ });
+ await page.goto(base+'/proxy-workshop.html',{waitUntil:'domcontentloaded'});
+ await page.locator('#openImporter').click();
+ await page.waitForFunction(()=>document.querySelector('#proxyImportStatus')?.textContent.includes('ready'));
+ await page.locator('#piSet').selectOption('M7');
+ await page.locator('#piSearch').fill('057');
+ await page.waitForFunction(()=>document.querySelectorAll('.pi-card').length===1);
+ const tile=page.locator('.pi-card').first();
+ if(!(await tile.textContent()).includes('Mega Lucario Z ex'))
+   throw Error('M7 057 resolved to wrong card in Proxy Workshop');
+ const art=tile.locator('img').first();
+ await art.evaluate(img=>img.decode());
+ const dims=await art.evaluate(img=>[img.naturalWidth,img.naturalHeight]);
+ if(dims[0]<350||dims[1]<480)throw Error('M7 057 artwork not rendered at card resolution: '+dims);
+ await tile.locator('[data-quick-qty="1"]').click();
+ await page.waitForFunction(()=>window.__proxyQueue?.groups().length===1);
+ console.log('PASS real Proxy Workshop: Japanese M7 set filter, #057 card identity, rendered art, 1-card print queue.');
+
 }finally{await browser.close();await new Promise(resolve=>srv.close(resolve))}
