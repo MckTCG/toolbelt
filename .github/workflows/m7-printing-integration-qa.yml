@@ -1,0 +1,29 @@
+name: M7 exact-printing image integration QA
+on:
+  push:
+    branches:
+      - workstream/m7-image-recovery-20270101
+    paths:
+      - public/data/temp-catalog-v1.json
+      - public/preview-printing-core.mjs
+      - public/temp-central-core.mjs
+      - scripts/test-preview-expansion.mjs
+      - .github/workflows/m7-printing-integration-qa.yml
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify 114 exact Japanese printing aliases, artwork and deck/proxy import
+        run: node scripts/test-preview-expansion.mjs
+      - name: Verify image files and catalogue mapping
+        run: node scripts/audit-m7-image-identities.mjs
+      - name: Existing Deck Builder test suite
+        run: node scripts/test-deck-builder.mjs
+      - name: Existing Deck Viewer import tests
+        run: node scripts/test-deck-viewer-import.mjs
