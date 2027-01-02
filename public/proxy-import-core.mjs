@@ -15,7 +15,10 @@ export function combineCatalog(standard,dbStore={}){
  if(!Array.isArray(standard?.entities)||!Array.isArray(standard?.sets))throw Error('Invalid Card DB catalogue.');
  const tempSets=new Set((dbStore.tempSets||[]).filter(s=>s?.code&&s.code!=='TMPDELTAREIGN').map(s=>s.code));
  const temp=(dbStore.tempCards||[]).filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&tempSets.has(r.setCode)).map(r=>tempEntity(r));
- return {cards:[...standard.entities,...temp],sets:[...standard.sets.map(s=>({code:s.set_code,name:s.name})),...(dbStore.tempSets||[]).filter(s=>tempSets.has(s.code)).map(s=>({code:s.code,name:'TEMP — '+s.name}))]};
+ const sets=[...standard.sets.map(s=>({code:s.set_code,name:s.name})),...(dbStore.tempSets||[]).filter(s=>tempSets.has(s.code)).map(s=>({code:s.code,name:'TEMP — '+s.name}))];
+ if(temp.some(c=>c.printings.some(p=>p.set_code==='M7'))&&!sets.some(s=>s.code==='M7'))
+   sets.push({code:'M7',name:'Aura Seeker — Japanese printings (provisional)'});
+ return {cards:[...standard.entities,...temp],sets};
 }
 export function subtypeOf(c){
  if(c.card_type==='Energy')return isBasicEnergy(c)?'Basic':'Special';
@@ -31,7 +34,8 @@ export function matchCard(c,filters={}){
  if(subtype==='Pokémon ex'){if(c.card_type!=='Pokémon'||!/\bex\b/i.test(c.name||''))return false}
  else if(subtype&&subtypeOf(c)!==subtype)return false;
  if(!q)return true;
- const search=[c.name,c.combined_text,c.pokemon_types,...(c.printings||[]).map(p=>[p.set_code,p.card_number,p.rarity].join(' '))].join(' ');
+ const scoped=set?(c.printings||[]).filter(p=>p.set_code===set):(c.printings||[]);
+ const search=[c.name,c.combined_text,c.pokemon_types,...scoped.map(p=>[p.set_code,p.card_number,p.rarity].join(' '))].join(' ');
  return normalizeName(search).includes(q);
 }
 export function findPrinting(c,printingId,setCode=''){

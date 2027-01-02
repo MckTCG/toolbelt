@@ -1,0 +1,26 @@
+name: M7 artwork visual-review sheets
+on:
+  push:
+    branches:
+      - workstream/m7-image-recovery-20270101
+    paths:
+      - scripts/build-m7-review-sheets.py
+      - .github/workflows/m7-review-sheets.yml
+permissions:
+  contents: read
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Pillow>=10,<13'
+      - name: Create four visual QA contact sheets
+        run: python scripts/build-m7-review-sheets.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m7-114-card-review-sheets
+          path: review-artifacts/m7/*.jpg
+          retention-days: 30

@@ -17,13 +17,23 @@ const master=JSON.parse(fs.readFileSync(new URL('../public/card-db.html',import.
 const {view}=mergeTempStores({tempSets:[],tempCards:[]},central);
 const {cards}=combineCatalog(master,view);
 for(const c of flo){
- const projected=previewEntity(c),p=projected.printings[0];
+ const projected=previewEntity(c),p=projected.printings.find(p=>p.printing_id===c.id+':printing');
+ assert(p,'Stable legacy TEMP printing retained');
  assert.equal(projected.temp,true);assert.equal(p.printing_id,c.id+':printing');assert.equal(projected.combined_text,c.textEN);
  assert.equal(c.status,'provisional');assert.equal(c.category==='Pokémon'?['Basic','Stage 1','Stage 2'].includes(c.stage):!!c.stage,true);
  // Every alias must round-trip through EACH text deck import path.
  for(const a of c.printingAliases){
   const line='1 '+c.name+' '+a.setCode+' '+Number(a.number);
-  assert(matchesPrinting(p,a.setCode,a.number));
+  const selected=projected.printings.find(p=>matchesPrinting(p,a.setCode,a.number));
+  assert(selected,'Alias resolves '+line);
+  if(a.setCode==='M7'){
+   const num=String(a.number).padStart(3,'0');
+   assert.equal(selected.set_code,'M7',line);
+   assert.equal(selected.card_number,num,line);
+   assert(selected.image_url.endsWith('/'+num+'.jpg'),line);
+   assert.equal(selected.image_url,c.m7Artwork[num],line);
+   assert(imageCandidates(selected).length>0,'Japanese card has real indexed art '+line);
+  }
   assert.equal(parseTextDeck(line,cards)[0].entityId,c.id,line);
   const viewer=parseViewerDeck(line,cards);
   assert.equal(viewer.rows[0].entityId,c.id,line);assert(viewer.rows[0].snapshot.temp,line);
@@ -45,6 +55,6 @@ const rows=[row(basic,4),row(energy,56)];
 assert(deckChecks(rows,60,'practice').ready);assert(!deckChecks(rows,60,'standard').ready);
 assert.equal(deckMetrics(expandRows(rows)).basics,4);
 const payload=makePayload({id:'preview',name:'Preview',size:60,mode:'practice'},rows,'https://example.test','full');
-assert.equal(payload.cards[0].temp,true);assert.equal(payload.cards[0].stage,'Basic');assert.equal(payload.cards[0].image,'');
+assert.equal(payload.cards[0].temp,true);assert.equal(payload.cards[0].stage,'Basic');assert.match(payload.cards[0].image,/\/card-images\/m7-official\/001\.jpg$/);
 assert.equal(sanitizePayload(payload).rows[0].entityId,basic.entity_id);
-console.log('PASS: 115 projected FLO printings, all 114 JP aliases, exact cross-module imports, stable identities, conflict quarantine, no fabricated art, practice-only legality and opening-hand handoff.');
+console.log('PASS: 115 projected FLO records, all 114 JP aliases with exact artwork URLs, cross-module imports, stable original printing IDs, distinct English/Japanese printings, practice-only legality and opening-hand handoff.');
